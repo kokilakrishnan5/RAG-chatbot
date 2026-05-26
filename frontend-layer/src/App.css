@@ -1,0 +1,144 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* Background */
+.chat-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: white; /* deep navy background */
+}
+
+/* Chat container */
+.chat-container {
+  width: 800px;
+  height: 950px;
+  background: #14243c; /* slightly lighter navy */
+  border-radius: 16px;
+  border: 1px solid #1f2f4a;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+  padding: 18px;
+  border-bottom: 1px solid #1f2f4a;
+  background: #e5e7eb; /* light header like your image */
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Chat messages */
+.chat-box {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Message wrapper */
+.message-wrapper {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.message-wrapper.user {
+  flex-direction: row-reverse;
+}
+
+/* Avatar */
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1e40af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+/* Message bubble */
+.message {
+  max-width: 70%;
+  padding: 16px 20px;
+  border-radius: 14px;
+  font-size: 0.97rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* User message */
+.message-wrapper.user .message {
+  background: #3b82f6;
+  color: #ffffff;
+  border-bottom-right-radius: 4px;
+}
+
+/* Assistant message */
+.message-wrapper.assistant .message {
+  background: #1e2f47; /* dark card style */
+  color: #e5e7eb;
+  border: 1px solid #2e3f5c;
+  border-bottom-left-radius: 4px;
+}
+
+/* Input area */
+.input-box {
+  display: flex;
+  padding: 18px;
+  border-top: 1px solid #1f2f4a;
+  background: #1a2a44;
+}
+
+/* Input field */
+.input-box input {
+  flex: 1;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 0.96rem;
+  background: #e5e7eb;
+}
+
+/* Button */
+.input-box button {
+  margin-left: 12px;
+  padding: 12px 22px;
+  border: none;
+  background: #3b82f6;
+  color: #ffffff;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-box button:hover {
+  background: #2563eb;
+}
+
+/* Scrollbar */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 3px;
+}
